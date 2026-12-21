@@ -6,7 +6,7 @@
 
 ### Aspiring AI/ML Engineer · CSE (Artificial Intelligence) Student
 
-I enjoy turning data and ideas into practical software — especially with **Python, Machine Learning, and AI**.
+Building practical projects across **AI, Machine Learning, Data Science, and Full-Stack Development**.
 
 [![GitHub followers](https://img.shields.io/github/followers/jeevan4831?label=Followers&style=for-the-badge&logo=github)](https://github.com/jeevan4831)
 [![Profile views](https://komarev.com/ghpvc/?username=jeevan4831&style=for-the-badge&color=blueviolet)](https://github.com/jeevan4831)
@@ -17,71 +17,86 @@ I enjoy turning data and ideas into practical software — especially with **Pyt
 
 ## 👨‍💻 About Me
 
-- 🎓 Studying **Computer Science and Engineering (Artificial Intelligence)** at MIT Mysore.
-- 🤖 Working towards becoming an **AI/ML Engineer**.
-- 🧠 Interested in Machine Learning, Deep Learning, Data Science, and AI-powered applications.
-- 🛠️ I learn by building projects, experimenting with datasets, and improving step by step.
-- 🌱 Currently strengthening my skills in model development, evaluation, and deployment.
+- 🎓 Computer Science and Engineering (Artificial Intelligence) student at MIT Mysore.
+- 🎯 Working towards an **AI/ML Engineer** career.
+- 🤖 Interested in Machine Learning, Deep Learning, Data Science, and AI-powered products.
+- 💻 Enjoy building end-to-end applications, experimenting with datasets, and learning by doing.
+- 🌱 Currently improving my skills in model development, software engineering, and deployment.
 
 ---
 
 ## 🧰 Tech Stack & Tools
 
-**AI / Data Science**
+**Languages & Data**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
-**Development**
-
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-**Tools**
+**AI / Machine Learning**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+**Web & Backend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+**Developer Tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🌱 PlantVillage Crop Disease Classification
-A CNN-based deep learning proof project for classifying crop leaf diseases.
+### 🤖 SmartTask — AI-Powered Task Management
+A productivity and task management application with an AI assistant.
+- Task and category management, calendar, reminders, and productivity analytics.
+- Gemini-powered task breakdown and scheduling suggestions.
+- **Stack:** React, TypeScript, Tailwind CSS, Express, Supabase, Google Gemini.
+- [View Repository](https://github.com/jeevan4831/to-do-so-ai-task-management)
 
-- Dataset: PlantVillage — **54,305 images, 38 classes, 14 crops**.
-- Built as a multi-class image classification project using TensorFlow/Keras.
-- Focus: image preprocessing, CNN training, and model evaluation.
+### 🔐 Wi-Fi Security Analyzer
+A local Wi-Fi security auditing dashboard for Windows.
+- Scans nearby networks and classifies security risk levels.
+- Includes suspicious access point checks, trusted BSSID watchlist, alerts, and a 3D radar dashboard.
+- **Stack:** Python, Windows WLAN API, Tkinter, HTML/CSS/JavaScript.
+- [View Repository](https://github.com/jeevan4831/wifi-security-analyzer)
 
 ### ❤️ Heart Disease Risk Factor Analysis and Prediction
-A data science mini-project using the Framingham Heart Study dataset.
+A data science project using the Framingham Heart Study dataset.
+- Data preparation, statistical analysis, visualizations, and classification model evaluation.
+- Compares Logistic Regression, Decision Tree, and Random Forest baselines.
+- [View Repository](https://github.com/jeevan4831/Heart-Disease-Risk-Factor-Analysis-and-Prediction-Using-Data-Science)
 
-- Data preparation, statistical analysis, and exploratory data analysis.
-- Examines health-related risk factors and incident coronary heart disease.
-- Machine learning and model evaluation are part of the project workflow.
-
-### 🌾 KrishiAI — AI-Powered Smart Farming Assistant
-An ongoing smart agriculture project designed for farmers in Karnataka and across India.
-
-- Planned capabilities include crop disease identification, Kannada voice assistance, weather information, and market prices.
-- Focus: making useful AI tools more accessible to farmers.
+### 🌾 KrishiAI — Smart Farming Assistant
+An ongoing AI-powered agriculture assistant project.
+- Planned features include crop disease identification, Kannada voice assistance, weather information, and market prices.
 - Repository is currently private.
+- [Private Repository](https://github.com/jeevan4831/krishiai-smart-farm)
 
-### 🔐 MediVault — Secure Document Management
-A web application concept for personal document management and consent-based temporary sharing.
+### 🗂️ MediVault — Secure Document Management
+A web application for personal document organization and consent-based temporary sharing.
+- **Stack:** React, Vite, Tailwind CSS, Python, FastAPI, SQLAlchemy, MySQL.
+- [View Repository](https://github.com/jeevan4831/medivault) · [Live Demo](https://medivault-iota.vercel.app)
 
-- Frontend: React, Vite, and Tailwind CSS.
-- Backend: Python, FastAPI, SQLAlchemy, and MySQL.
-- [Visit the project website](https://medivault-iota.vercel.app) · [View repository](https://github.com/jeevan4831/medivault)
+### ☁️ Kaveri Spice Pavilion — Cloud-Based Restaurant Ordering
+A responsive restaurant menu and ordering application designed for Ubuntu VM hosting.
+- Menu browsing, filters, cart, GST calculation, checkout validation, and printable invoice.
+- **Stack:** HTML, CSS, JavaScript, Apache2, OpenStack deployment workflow.
+- [View Repository](https://github.com/jeevan4831/CLOUD-BASED-RESTAURANT-MENU-ORDERING-SYSTEM)
 
 ---
 
@@ -100,17 +115,17 @@ A web application concept for personal document management and consent-based tem
 
 ## 🎯 Current Focus
 
-- Strengthening Python and core Machine Learning concepts.
-- Learning to build, evaluate, and explain deep learning models.
-- Developing practical AI projects from data preparation to deployment.
-- Exploring cloud technologies for scalable AI applications.
+- Strengthening Python, data structures, and core Machine Learning concepts.
+- Building and evaluating practical AI/ML models.
+- Developing full-stack applications that solve real problems.
+- Improving deployment, documentation, and software engineering practices.
 
 ---
 
 ## 🤝 Let's Connect
 
 - GitHub: [@jeevan4831](https://github.com/jeevan4831)
-- Portfolio projects: [Explore my repositories](https://github.com/jeevan4831?tab=repositories)
+- Explore my work: [Repositories](https://github.com/jeevan4831?tab=repositories)
 
 <div align="center">
 
